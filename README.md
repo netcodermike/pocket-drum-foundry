@@ -22,7 +22,7 @@ npm test
 npm start
 ```
 
-Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Start audio with an explicit button click.
+Open http://127.0.0.1:8080 in a modern browser. The synth, sequencer and pattern rules run directly as JavaScript modules. Start audio with an explicit button click.
 
 ## Usage and examples
 
@@ -39,3 +39,5 @@ No analytics or accounts are built in. Local file tools process only the paths y
 ## Development
 
 Run the validation commands above before submitting changes. GitHub Actions runs these checks on pushes and pull requests. See the workflow for the reproducible toolchain. A successful workflow verifies the tested paths; manual audio-device behavior is documented separately.
+
+The moving outline shows which of the sixteen steps is playing. Use individual levels for Kick, Snare and Hat or set a voice to zero to silence it. Existing three-row JSON patterns still import and export unchanged.
